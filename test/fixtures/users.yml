@@ -1,0 +1,11 @@
+<% encrypted_password_user_one     = BCrypt::Password.create("asdf;lkj") %>
+<% encrypted_password_user_two     = BCrypt::Password.create("ndiskou88") %>
+
+user_one:
+  username: joe_nzima
+  email: joe.nzima@mail.com
+  encrypted_password: <%= encrypted_password_user_one %>
+user_two:
+  username: jane_nzima
+  email: jane.nzima@mail.com
+  encrypted_password: <%= encrypted_password_user_two %>
