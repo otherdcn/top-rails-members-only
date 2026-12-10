@@ -1,0 +1,19 @@
+<% content_for :title, "All Posts" %>
+
+<h1>All Posts</h1>
+
+<div>
+  <%= link_to "New Post", new_post_path %>
+</div><br>
+
+<div>
+  <% @posts.each do |post| %>
+    <h2>
+      <%= post.subject %>
+    </h2>
+    <div>
+      <%= post.body %>
+    </div>
+    <hr>
+  <% end %>
+</div>
